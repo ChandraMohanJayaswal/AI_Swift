@@ -11,7 +11,26 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "AI_Swift", "target-membership": [ "AI_Swift" ] },
+    {
+      "kind": "folder",
+      "path": "AI_Swift",
+      "target-membership": [
+        "AI_Swift",
+      ],
+      "membership-exceptions": [
+        {
+          "target": "AI_SwiftTests",
+          "inclusions": [
+            "AIProblems/N-Puzzle/N-Puzzle.md",
+          ],
+        }, {
+          "target": "AI_SwiftUITests",
+          "inclusions": [
+            "AIProblems/N-Puzzle/N-Puzzle.md",
+          ],
+        },
+      ],
+    },
     { "kind": "folder", "path": "AI_SwiftTests", "target-membership": [ "AI_SwiftTests" ] },
     { "kind": "folder", "path": "AI_SwiftUITests", "target-membership": [ "AI_SwiftUITests" ] },
     {
